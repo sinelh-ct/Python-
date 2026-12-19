@@ -1,4 +1,4 @@
-# Python-
+# Python- My Band Generator 
 print("Hello, World...\nWelcome to the Band Generator!")
 
 city, pet = input().split(maxsplit=1)
